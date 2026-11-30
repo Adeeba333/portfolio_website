@@ -85,6 +85,16 @@
     }
 
     var projects = [
+        {       
+        title: 'FreelaAxis',
+        text:
+            'A responsive personal portfolio website showcasing my technical skills, development projects, ' +
+            'internship experience, and IEEE research publication, with interactive features and a clean user interface.',
+        tags: ['HTML', 'CSS', 'JavaScript'],
+        category: 'web',
+        github: 'https://github.com/Adeeba333/portfolio_website',
+        vercel: 'https://adeebatimmaportfolio.vercel.app/'
+        },
         {
         title: 'TaskFlow',
         text:
