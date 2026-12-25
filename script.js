@@ -94,8 +94,17 @@
             category: 'web',
             github: 'https://github.com/Adeeba333/PortfolioWebsiteProject_TAVERN',
         },
-        {       
+        {
         title: 'FreelaAxis',
+        text: 'FreelaAxis – Responsive React dashboard featuring project management, ' +
+                'earnings analytics, task visualizations, profile settings, ' +
+                'interactive filtering, and persistent dark/light mode.',
+        tags: ['React', 'HTML', 'CSS', 'JavaScript'],
+        category: 'web',
+        github: 'https://github.com/Adeeba333/Elevvo_Frontend_Development_task6',
+        },
+        {       
+        title: 'Portfolio Website',
         text:
             'A responsive personal portfolio website showcasing my technical skills, development projects, ' +
             'internship experience, and IEEE research publication, with interactive features and a clean user interface.',
