@@ -85,6 +85,15 @@
     }
 
     var projects = [
+        {title: 'TAVERN',
+            text:
+                'A game community website built with React and the RAWG API: ' +
+                'search and filter games, game pages, a wishlist, reviews ' +
+                'and a dark/light theme.',
+            tags: ['React', 'React Router', 'Tailwind CSS', 'RAWG API'],
+            category: 'web',
+            github: 'https://github.com/Adeeba333/PortfolioWebsiteProject_TAVERN',
+        },
         {       
         title: 'FreelaAxis',
         text:
